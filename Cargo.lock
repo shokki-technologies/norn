@@ -2067,7 +2067,7 @@ version = "1.0.0-rc.3"
 dependencies = [
  "tokio",
  "tokio-util",
- "windows-sys 0.61.2",
+ "windows-sys 0.101.0",
 ]
 
 [[package]]
