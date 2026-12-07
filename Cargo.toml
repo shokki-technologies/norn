@@ -92,7 +92,7 @@ bytes = "1"
 futures-core = "0.3"
 # Windows only: the owner-only security descriptor for named pipes, which
 # std and tokio cannot build safely. Already in tokio's graph.
-windows-sys = { version = "0.61", default-features = false }
+windows-sys = { version = "0.101", default-features = false }
 # The data volume's free space, for the disk budget (norn-runtime); std has no
 # such call, and libc's or windows-sys's would need `unsafe`. Pure Rust: rustix
 # on Unix, windows-sys (already in tokio's graph) on Windows.
