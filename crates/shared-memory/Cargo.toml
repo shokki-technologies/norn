@@ -24,7 +24,7 @@ iceoryx2 = { workspace = true }
 # at the release whose build scripts xtask audited (xtask/src/iceoryx2.rs),
 # whatever `cargo update` finds.
 iceoryx2-pal-posix = "=0.11.0"
-iceoryx2-pal-os-api = "=0.10.1"
+iceoryx2-pal-os-api = "=0.11.0"
 
 [dev-dependencies]
 norn-ipc = { path = "../ipc" }
