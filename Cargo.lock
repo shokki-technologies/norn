@@ -1182,7 +1182,7 @@ dependencies = [
  "iceoryx2-bb-system-types",
  "iceoryx2-cal",
  "iceoryx2-log",
- "iceoryx2-pal-configuration",
+ "iceoryx2-pal-configuration 0.10.1",
  "serde",
  "tiny-fn",
  "toml 0.9.12+spec-1.1.0",
@@ -1195,7 +1195,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "479f08a6de942195df50a07b7be4ab48ab03a6a05d7e8aac8c94fedde853244b"
 dependencies = [
  "iceoryx2-bb-elementary-traits",
- "iceoryx2-pal-concurrency-sync",
+ "iceoryx2-pal-concurrency-sync 0.10.1",
 ]
 
 [[package]]
@@ -1233,7 +1233,7 @@ dependencies = [
  "iceoryx2-bb-concurrency",
  "iceoryx2-bb-elementary-traits",
  "iceoryx2-log",
- "iceoryx2-pal-concurrency-sync",
+ "iceoryx2-pal-concurrency-sync 0.10.1",
  "serde",
 ]
 
@@ -1270,7 +1270,7 @@ dependencies = [
  "iceoryx2-bb-system-types",
  "iceoryx2-log",
  "iceoryx2-pal-os-api",
- "iceoryx2-pal-posix",
+ "iceoryx2-pal-posix 0.10.1",
 ]
 
 [[package]]
@@ -1294,8 +1294,8 @@ checksum = "bdcdbf0487574bc91484160d9028c9f3e0a6012ada3a05c2d05ae1882495ffbe"
 dependencies = [
  "iceoryx2-bb-print",
  "iceoryx2-log-types",
- "iceoryx2-pal-concurrency-sync",
- "iceoryx2-pal-posix",
+ "iceoryx2-pal-concurrency-sync 0.10.1",
+ "iceoryx2-pal-posix 0.10.1",
 ]
 
 [[package]]
@@ -1328,8 +1328,8 @@ dependencies = [
  "iceoryx2-bb-print",
  "iceoryx2-bb-system-types",
  "iceoryx2-log",
- "iceoryx2-pal-configuration",
- "iceoryx2-pal-posix",
+ "iceoryx2-pal-configuration 0.10.1",
+ "iceoryx2-pal-posix 0.10.1",
  "serde",
  "tiny-fn",
 ]
@@ -1354,8 +1354,8 @@ dependencies = [
  "iceoryx2-bb-elementary",
  "iceoryx2-bb-elementary-traits",
  "iceoryx2-log",
- "iceoryx2-pal-configuration",
- "iceoryx2-pal-posix",
+ "iceoryx2-pal-configuration 0.10.1",
+ "iceoryx2-pal-posix 0.10.1",
  "serde",
 ]
 
@@ -1390,7 +1390,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "aba8ace739027d084ea20f0bf2eca36ace923ce39590c957d9ad5ec699a4488e"
 dependencies = [
  "iceoryx2-log-types",
- "iceoryx2-pal-concurrency-sync",
+ "iceoryx2-pal-concurrency-sync 0.10.1",
 ]
 
 [[package]]
@@ -1406,10 +1406,22 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a3f85013309fb25f93936e2b435ff945349134961d6e1f47727b21d215b2be99"
 
 [[package]]
+name = "iceoryx2-pal-concurrency-sync"
+version = "0.11.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a68bf61c3cd1edd3862db16aa09367e0dfd854af96032b32648075ebdf376054"
+
+[[package]]
 name = "iceoryx2-pal-configuration"
 version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1c125f4538282a6501bfa007a97040d14803b52a745eafe9e7fcec26fc8c9f49"
+
+[[package]]
+name = "iceoryx2-pal-configuration"
+version = "0.11.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6d4b5effd15cec3d47e113a89fd2249556048e5c049fc9d7f6667244358bb796"
 
 [[package]]
 name = "iceoryx2-pal-os-api"
@@ -1417,7 +1429,7 @@ version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8a1479b0b7e7a89b720614909e55d5cc34685451ac7f9092d59aa78c4142e924"
 dependencies = [
- "iceoryx2-pal-posix",
+ "iceoryx2-pal-posix 0.10.1",
  "libc",
 ]
 
@@ -1429,8 +1441,22 @@ checksum = "39c28f4a1e197a06c64fc2614c8ea667dcad4f29a30014e98ee70972af30fac2"
 dependencies = [
  "bindgen",
  "cc",
- "iceoryx2-pal-concurrency-sync",
- "iceoryx2-pal-configuration",
+ "iceoryx2-pal-concurrency-sync 0.10.1",
+ "iceoryx2-pal-configuration 0.10.1",
+ "libc",
+ "windows-sys 0.48.0",
+]
+
+[[package]]
+name = "iceoryx2-pal-posix"
+version = "0.11.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "cd067408d896ac7628f358e30aad396dd33331a6563d7eae5aac401374bd10d6"
+dependencies = [
+ "bindgen",
+ "cc",
+ "iceoryx2-pal-concurrency-sync 0.11.0",
+ "iceoryx2-pal-configuration 0.11.0",
  "libc",
  "windows-sys 0.48.0",
 ]
@@ -1441,7 +1467,7 @@ version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "556f0dfaf3ca30d06115eb7718232c07de359a2de3e9c15950a4e593c841d8e6"
 dependencies = [
- "iceoryx2-pal-posix",
+ "iceoryx2-pal-posix 0.10.1",
 ]
 
 [[package]]
@@ -2014,7 +2040,7 @@ version = "1.0.0-rc.3"
 dependencies = [
  "iceoryx2",
  "iceoryx2-pal-os-api",
- "iceoryx2-pal-posix",
+ "iceoryx2-pal-posix 0.11.0",
  "norn-ipc",
  "proptest",
  "tokio",
